@@ -1,0 +1,43 @@
+.documents-list {
+  display: grid;
+  gap: 20px;
+}
+
+.document-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.document-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.document-header h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.document-meta {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 10px;
+  color: #666;
+  font-size: 12px;
+}
+
+.document-preview {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 10px;
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 12px;
+}
